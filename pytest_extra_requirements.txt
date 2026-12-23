@@ -2,3 +2,6 @@
 
 # ansible and dependencies for all supported platforms
 ansible-core ; python_version > "2.6"
+
+# needed by the kernel_settings_get_config module
+configobj
